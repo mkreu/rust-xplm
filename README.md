@@ -1,8 +1,7 @@
-# X-Plane plugin APIs for Rust
+> [!WARNING]
+> This project is now maintained by Saso Kiselkov at https://codeberg.org/skiselkov/rust-xplm
 
-[![Crates.io Version](https://img.shields.io/crates/v/xplm.svg)](https://crates.io/crates/xplm)
-[![Documentation](https://docs.rs/xplm/badge.svg)](https://docs.rs/xplm)
-[![License](https://img.shields.io/crates/l/xplm.svg)](https://github.com/samcrow/rust-xplm#license)
+# X-Plane plugin APIs for Rust
 
 ## Purpose
 
